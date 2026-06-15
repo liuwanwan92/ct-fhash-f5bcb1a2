@@ -1,0 +1,14 @@
+﻿// constant
+WIN32_ERROR
+WM_GETMINMAXINFO
+// struct
+MINMAXINFO
+// function
+DefSubclassProc
+GetCurrentPackageId
+GetCursorPos
+GetDpiForWindow
+GetWindowPlacement
+SetForegroundWindow
+SetWindowSubclass
+ShowWindow
